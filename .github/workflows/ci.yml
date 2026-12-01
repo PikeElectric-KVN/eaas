@@ -107,7 +107,7 @@ jobs:
 
       # A verified or unknown finding fails the job.
       - name: TruffleHog
-        uses: trufflesecurity/trufflehog@3bd2b5887eb0efb8fa18bfd1d296032924e4ffdc # v3.99.9
+        uses: trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71 # v3.100.1
         with:
           version: 3.99.9
           extra_args: --results=verified,unknown
@@ -146,7 +146,7 @@ jobs:
       # repository. Settings in .github/zizmor.yml.
       - name: zizmor
         if: ${{ !cancelled() }}
-        uses: zizmorcore/zizmor-action@45d7276c9ca790aabd705e31ca99c6185c3e76dd # v0.8.1
+        uses: zizmorcore/zizmor-action@1b4550e929643b8b26a62303c6bd64814271a4f1 # v0.9.2
         with:
           version: 1.32.0
           advanced-security: false
